@@ -1,0 +1,13 @@
+name: taskflow-claude-java
+
+services:
+  taskflow:
+    build: .
+    image: taskflow:claude-java-workshop
+    ports:
+      - "8080:8080"
+    volumes:
+      - taskflow-data:/app/data
+
+volumes:
+  taskflow-data:
